@@ -20,6 +20,7 @@ version1
 10. user can operate above operation via REST API
 11. user can see the detail of vpc via API.
 12. create route table and manage routing(automatically).
+13. Multiple VPCs can habe overlapping CIDR ranges.
 
 ## Non-Functional Requirements
 
